@@ -1,7 +1,7 @@
 cask "t3-code@nightly" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.0.29-nightly.20260716.825"
+  version "0.0.29-nightly.20260717.832"
 
   artifact = on_system_conditional linux: "T3-Code-#{version}-x86_64.AppImage",
                                    macos: "T3-Code-#{version}-#{arch}.dmg"
@@ -28,8 +28,8 @@ cask "t3-code@nightly" do
   end
 
   on_macos do
-    sha256 arm:   "1f9a882295a8049f49008c380a9716fa45223d21a1791a02fc7b6f0c3d08a010",
-           intel: "e62ce64d784804b0b5fcfb8e9a5d813e200ed0733cb542e005bd7923a41400ee"
+    sha256 arm:   "486407e7aebb3de17fbac706cfd9a84dea7889b5dea3bf1c531d807e2987b54e",
+           intel: "f379d7fb72fc4db75a64f3bedfaf7e5b13a27813ad101a7c230198a79fdfcfa1"
 
     auto_updates true
     depends_on macos: :monterey
@@ -48,7 +48,7 @@ cask "t3-code@nightly" do
   end
 
   on_linux do
-    sha256 "4b85189a1611fae29498c4d1eaeac2bc527c3cd8b5cfdc5b62e1f1bfc56ee82c"
+    sha256 "13094e8fd02c268269a4d6434af6958a58a24e47240798cb6973443b88858bc1"
 
     depends_on arch: :x86_64
     app_image artifact, target: "T3 Code Nightly.AppImage"
